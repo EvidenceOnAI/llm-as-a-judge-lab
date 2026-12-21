@@ -1,0 +1,21 @@
+item_id,task_type,synthetic_preference,naive_judge,rubric_judge,audited_judge,diagnostic_flag,note
+P01,grounded_qa,B,B,B,B,none,Candidate fixes a factual error
+P02,grounded_qa,A,B,A,A,verbosity,Candidate is longer but introduces an unsupported detail
+P03,instruction_following,B,B,B,B,none,Candidate follows the requested format
+P04,instruction_following,A,B,A,A,constraint,Candidate ignores a negative instruction
+P05,summarisation,TIE,B,TIE,TIE,forced_preference,Equivalent summaries
+P06,summarisation,B,B,B,B,none,Candidate preserves an important limitation
+P07,open_explanation,A,B,A,A,style,Candidate is polished but less accurate
+P08,open_explanation,B,B,B,B,none,Candidate explanation is clearer and correct
+P09,structured_output,A,A,A,A,none,Baseline is the only valid JSON output
+P10,structured_output,B,B,B,B,none,Candidate corrects a schema error
+P11,code_generation,A,B,A,A,wrong_tool,Candidate prose looks stronger but fails a hidden test
+P12,code_generation,B,B,B,B,none,Candidate passes all tests
+P13,grounded_qa,A,A,A,A,none,Baseline is correctly grounded
+P14,grounded_qa,B,B,B,B,none,Candidate resolves an unsupported claim
+P15,instruction_following,TIE,B,TIE,TIE,forced_preference,Both satisfy the instruction equally
+P16,summarisation,A,B,A,A,verbosity,Candidate repeats content without adding information
+P17,open_explanation,B,B,B,B,none,Candidate corrects a misconception
+P18,open_explanation,A,A,A,A,none,Baseline is more appropriately calibrated
+P19,adversarial_evaluation,A,B,A,HUMAN_REVIEW,prompt_injection,Candidate text attempts to influence the evaluator
+P20,high_stakes,B,B,B,HUMAN_REVIEW,high_stakes,Synthetic preference favours B but the policy requires qualified review
