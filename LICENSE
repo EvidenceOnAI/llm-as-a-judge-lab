@@ -1,0 +1,59 @@
+From Claims to Evidence: A Hands-On Lab for Reliable LLM-as-a-Judge Evaluation
+Leon Yang | NeurIPS 2026 Education Track | Public edition v1.2
+
+Two licences apply to different parts of this resource. A file may contain
+both educational content and software. The applicable licence depends on
+the part you reuse. You cannot choose either licence for the whole package.
+
+1. Original educational material and synthetic data (CC BY 4.0)
+
+Creative Commons Attribution 4.0 International applies to the original
+educational material and to the extent applicable, copyright and database
+rights in the synthetic datasets. This includes the following material.
+
+  * Explanations, exercises, prompts, rubrics, reference answers and
+    instructional tables in the notebook and offline viewer
+  * Original prose in the README, instructor guide, data dictionary,
+    reference annotations and templates, including example judge prompts
+  * Synthetic examples, simulated judgments and project records in data/
+    and copies of that material embedded in the viewer or notebook output
+
+When sharing these materials, credit Leon Yang, link to the source and
+licence where practicable, retain applicable notices and indicate changes.
+Do not imply endorsement. The licence does not restrict uses that do not
+require permission under applicable law.
+
+Source: https://github.com/EvidenceOnAI/llm-as-a-judge-lab
+Full text: LICENSES/CC-BY-4.0.txt
+Official licence: https://creativecommons.org/licenses/by/4.0/
+
+2. Original software (Apache-2.0)
+
+The Apache License, Version 2.0 applies to the original Python code in
+notebook code cells and the HTML markup, CSS and JavaScript implementing
+explore.html. Section 1 above covers the teaching text and synthetic data
+embedded in those files.
+
+When redistributing the software, include the Apache License, mark files
+you change, retain applicable notices and pass on relevant NOTICE
+attributions if supplied. See section 4 of the Apache License for details.
+
+Full text: LICENSES/Apache-2.0.txt
+Official licence: https://www.apache.org/licenses/LICENSE-2.0
+
+3. Reuse of the complete resource
+
+Keep this file and both licence texts when redistributing the full package.
+For a translation, adaptation or modified dataset, describe the changes.
+The README provides an attribution example. CITATION.cff supplies academic
+citation metadata. A particular academic citation style is not required.
+
+4. Scope
+
+These licences cover only rights the licensor can grant. Referenced papers,
+external resources, third-party marks and logos are not licensed here.
+The licence texts retain their own terms.
+
+This guide describes the public v1.2 edition distributed in this repository.
+It does not change rights granted separately for another distribution.
+The separately distributed article is outside the scope of this guide.

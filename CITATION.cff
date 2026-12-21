@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: >-
+  Please cite the NeurIPS 2026 educational resource below. If you use the
+  GitHub edition, also identify the version you used and link to the repository.
+type: software
+title: "From Claims to Evidence: A Hands-On Lab for Reliable LLM-as-a-Judge Evaluation"
+authors:
+  - family-names: Yang
+    given-names: Leon
+    affiliation: "School of IT, Deakin University, Australia"
+    orcid: "https://orcid.org/0000-0002-2386-4165"
+version: "1.2"
+repository-code: "https://github.com/EvidenceOnAI/llm-as-a-judge-lab"
+url: "https://github.com/EvidenceOnAI/llm-as-a-judge-lab"
+abstract: >-
+  An offline notebook and interactive viewer for auditing a simulated LLM
+  judge. Learners compare evaluation protocols, examine order effects,
+  distinguish ties from referrals and decide what a preference count
+  can establish about a proposed model improvement.
+keywords:
+  - LLM-as-a-Judge
+  - model evaluation
+  - AI education
+  - responsible AI
+  - open educational resources
+# The licences cover distinct components. A CFF licence list would imply
+# alternatives. See LICENSE for CC BY 4.0 content and Apache-2.0 software.
+preferred-citation:
+  type: generic
+  title: "From Claims to Evidence: A Hands-On Lab for Reliable LLM-as-a-Judge Evaluation"
+  authors:
+    - family-names: Yang
+      given-names: Leon
+      affiliation: "School of IT, Deakin University, Australia"
+      orcid: "https://orcid.org/0000-0002-2386-4165"
+  year: 2026
+  collection-title: "NeurIPS 2026 Education Track"
+  format: "Educational resource"
+  url: "https://neurips.cc/virtual/2026/177855"
