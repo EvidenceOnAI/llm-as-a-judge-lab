@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: >-
-  Please cite the NeurIPS 2026 educational resource below. If you use the
-  GitHub edition, also identify the version you used and link to the repository.
+  Please cite the preprint for the analysis. If you use the lab, cite the
+  NeurIPS 2026 educational resource and identify the edition you used.
 type: software
 title: "From Claims to Evidence: A Hands-On Lab for Reliable LLM-as-a-Judge Evaluation"
 authors:
@@ -26,14 +26,26 @@ keywords:
 # The licences cover distinct components. A CFF licence list would imply
 # alternatives. See LICENSE for CC BY 4.0 content and Apache-2.0 software.
 preferred-citation:
-  type: generic
-  title: "From Claims to Evidence: A Hands-On Lab for Reliable LLM-as-a-Judge Evaluation"
+  type: article
+  title: "From Claims to Evidence: Auditing the Reliability of LLM-as-a-Judge Evaluation"
   authors:
     - family-names: Yang
       given-names: Leon
       affiliation: "School of IT, Deakin University, Australia"
       orcid: "https://orcid.org/0000-0002-2386-4165"
+  journal: "arXiv preprint arXiv:2612.34021"
   year: 2026
-  collection-title: "NeurIPS 2026 Education Track"
-  format: "Educational resource"
-  url: "https://neurips.cc/virtual/2026/177855"
+  doi: "10.48550/arXiv.2612.34021"
+  url: "https://arxiv.org/abs/2612.34021"
+references:
+  - type: generic
+    title: "From Claims to Evidence: A Hands-On Lab for Reliable LLM-as-a-Judge Evaluation"
+    authors:
+      - family-names: Yang
+        given-names: Leon
+        affiliation: "School of IT, Deakin University, Australia"
+        orcid: "https://orcid.org/0000-0002-2386-4165"
+    year: 2026
+    collection-title: "NeurIPS 2026 Education Track"
+    format: "Educational resource"
+    url: "https://neurips.cc/virtual/2026/177855"

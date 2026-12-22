@@ -1,11 +1,19 @@
 # From Claims to Evidence: A Hands-On Lab for Reliable LLM-as-a-Judge Evaluation
 
+[![arXiv:2612.34021](https://img.shields.io/badge/arXiv-2612.34021-b31b1b.svg)](https://arxiv.org/abs/2612.34021)
+
 **Leon Yang** · School of IT, Deakin University, Australia  
 [NeurIPS 2026 Education Track](https://neurips.cc/virtual/2026/177855) · Public edition **v1.2** · [Cite this resource](#citation) · [Reuse the materials](#licensing)
 
 **A simulated LLM judge prefers System B on 17 of 20 response pairs. Would you claim that B improved?**
 
 Start with two votes of your own. On the first pair, see what happens when the judge reads the answers in reverse order. On the second, check whether the judge’s choice agrees with a scientific reference. Then return to the original 20 comparisons and write a conclusion you can defend.
+
+**Associated paper**
+
+[**From Claims to Evidence: Auditing the Reliability of LLM-as-a-Judge Evaluation**](https://arxiv.org/abs/2612.34021)
+
+The preprint uses the lab’s synthetic examples to show how a judge can be consistently wrong and how changing the judging protocol can affect a system comparison.
 
 ## Start here
 
@@ -55,11 +63,31 @@ The project CSV uses `synthetic_preference` for the constructed preference field
 
 ## Citation
 
-If you use the lab in teaching or research, please cite the original educational resource and identify the version you used.
+**For the analysis**, please cite the preprint.
 
-> Yang, L. (2026). *From Claims to Evidence: A Hands-On Lab for Reliable LLM-as-a-Judge Evaluation* [Educational resource]. NeurIPS 2026 Education Track. [Conference record](https://neurips.cc/virtual/2026/177855).
+> Yang, L. (2026). *From Claims to Evidence: Auditing the Reliability of LLM-as-a-Judge Evaluation*. [arXiv:2612.34021](https://arxiv.org/abs/2612.34021). [DOI](https://doi.org/10.48550/arXiv.2612.34021)
 
-For this edition, add *Public edition v1.2, EvidenceOnAI* and the [repository link](https://github.com/EvidenceOnAI/llm-as-a-judge-lab). [CITATION.cff](CITATION.cff) provides machine-readable metadata.
+<details>
+<summary>BibTeX for the preprint</summary>
+
+```bibtex
+@article{yang2026claims,
+  author  = {Yang, Leon},
+  title   = {From Claims to Evidence: Auditing the Reliability of {LLM-as-a-Judge} Evaluation},
+  journal = {arXiv preprint arXiv:2612.34021},
+  year    = {2026},
+  doi     = {10.48550/arXiv.2612.34021},
+  url     = {https://arxiv.org/abs/2612.34021}
+}
+```
+
+</details>
+
+**For the teaching materials**, cite the original resource and identify the edition you used.
+
+> Yang, L. (2026). *From Claims to Evidence: A Hands-On Lab for Reliable LLM-as-a-Judge Evaluation* [Educational resource]. NeurIPS 2026 Education Track. [Conference record](https://neurips.cc/virtual/2026/177855). [Public edition v1.2, EvidenceOnAI](https://github.com/EvidenceOnAI/llm-as-a-judge-lab/releases/tag/v1.2).
+
+[CITATION.cff](CITATION.cff) provides machine-readable metadata for the lab and identifies the preprint as the preferred citation.
 
 ## Licensing
 
